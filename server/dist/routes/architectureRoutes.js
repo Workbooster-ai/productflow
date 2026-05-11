@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const architectureController_1 = require("../controllers/architectureController");
+const auth_1 = require("../middleware/auth");
+const router = (0, express_1.Router)();
+router.post('/architectures', auth_1.authenticateToken, architectureController_1.createArchitecture);
+router.patch('/architectures/:id/approve', auth_1.authenticateToken, architectureController_1.approveArchitecture);
+router.get('/products/:productId/architectures', auth_1.authenticateToken, architectureController_1.getArchitectureByProduct);
+exports.default = router;

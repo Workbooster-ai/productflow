@@ -1,0 +1,334 @@
+
+> server@1.0.0 dev
+> nodemon --exec ts-node src/index.ts
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts,json[39m
+[32m[nodemon] starting `ts-node src/index.ts`[39m
+[dotenv@17.2.4] injecting env (3) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.4] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+Database connected: { now: 2026-02-07T17:46:24.389Z }
+Server is running on port 5001
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 288,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (5, 2, Manual Create Jobs, dev, 3, e32e3e3, completed, 2026-02-07 22:56:02.737468, null, 1).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/5 [31m500[0m 249.346 ms - 26[0m
+[0mGET /api/clients [36m304[0m 103.878 ms - -[0m
+[0mGET /api/products [36m304[0m 112.906 ms - -[0m
+[0mGET /api/tasks/my-tasks [32m200[0m 22.431 ms - 507[0m
+[0mGET /api/products [36m304[0m 44.136 ms - -[0m
+[0mGET /api/clients [36m304[0m 42.566 ms - -[0m
+[0mGET /api/products/2 [36m304[0m 13.351 ms - -[0m
+[0mGET /api/products/2/modules [36m304[0m 12.760 ms - -[0m
+[0mGET /api/products/2/features [36m304[0m 94.958 ms - -[0m
+[0mGET /api/products/2/requirements [36m304[0m 112.122 ms - -[0m
+[0mGET /api/features/3/tasks [36m304[0m 16.024 ms - -[0m
+[0mGET /api/users [36m304[0m 18.579 ms - -[0m
+[0mGET /api/features/3 [36m304[0m 16.774 ms - -[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 49.978 ms - 26[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 50.303 ms - 26[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 49.674 ms - 26[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 288,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (6, 4, Updated Test Task, dev, null, , in_development, 2026-02-07 23:11:55.574321, null, 1).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/6 [31m500[0m 245.570 ms - 26[0m
+[0mGET /api/features/3/tasks [36m304[0m 219.315 ms - -[0m
+[0mGET /api/users [36m304[0m 214.106 ms - -[0m
+[0mGET /api/features/3 [36m304[0m 222.550 ms - -[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 50.066 ms - 26[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 38.580 ms - 26[0m
+[0mGET /api/features/3 [36m304[0m 104.104 ms - -[0m
+[0mGET /api/features/3/tasks [36m304[0m 88.048 ms - -[0m
+[0mGET /api/users [36m304[0m 118.617 ms - -[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 42.721 ms - 26[0m
+[0mGET /api/features/3 [36m304[0m 16.736 ms - -[0m
+[0mGET /api/features/3/tasks [36m304[0m 16.054 ms - -[0m
+[0mGET /api/users [36m304[0m 114.760 ms - -[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 288,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, completed, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 40.399 ms - 26[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 288,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, completed, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 352.378 ms - 26[0m
+[0mGET /api/features/3 [36m304[0m 79.087 ms - -[0m
+[0mGET /api/features/3/tasks [36m304[0m 107.365 ms - -[0m
+[0mGET /api/users [36m304[0m 124.478 ms - -[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 52.487 ms - 26[0m
+error: new row for relation "tasks" violates check constraint "tasks_status_check"
+    at /Users/senthil/Desktop/ProductFlow/server/node_modules/pg-pool/index.js:45:11
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async updateTask (/Users/senthil/Desktop/ProductFlow/server/src/controllers/taskController.ts:89:30) {
+  length: 293,
+  severity: 'ERROR',
+  code: '23514',
+  detail: 'Failing row contains (4, 3, List All Jobs, dev, 2, List all jobs, in_development, 2026-02-07 22:53:41.22499, null, 3).',
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: 'public',
+  table: 'tasks',
+  column: undefined,
+  dataType: undefined,
+  constraint: 'tasks_status_check',
+  file: 'execMain.c',
+  line: '1958',
+  routine: 'ExecConstraints'
+}
+[0mPUT /api/tasks/4 [31m500[0m 103.654 ms - 26[0m
+[0mGET /api/features/2 [36m304[0m 56.436 ms - -[0m
+[0mGET /api/users [36m304[0m 140.297 ms - -[0m
+[0mGET /api/features/2/tasks [36m304[0m 145.771 ms - -[0m
+[32m[nodemon] restarting child process[39m
+[32m[nodemon] starting `ts-node src/index.ts`[39m
+node:events:502
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: read EIO
+    at TTY.onStreamRead (node:internal/stream_base_commons:218:20)
+Emitted 'error' event on ReadStream instance at:
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  errno: -5,
+  code: 'EIO',
+  syscall: 'read'
+}
+
+Node.js v20.19.5

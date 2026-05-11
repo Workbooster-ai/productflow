@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const assignmentController_1 = require("../controllers/assignmentController");
+const auth_1 = require("../middleware/auth");
+const router = (0, express_1.Router)();
+router.get('/assignments', auth_1.authenticateToken, assignmentController_1.getAssignments);
+router.get('/assignments/my', auth_1.authenticateToken, assignmentController_1.getMyAssignmentsByDate);
+router.post('/assignments', auth_1.authenticateToken, assignmentController_1.upsertAssignment);
+router.delete('/assignments/:id', auth_1.authenticateToken, assignmentController_1.deleteAssignment);
+router.get('/assignments/tasks', auth_1.authenticateToken, assignmentController_1.getAvailableTasks);
+exports.default = router;
